@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+scripts/data.csv
+scripts/output/
+
+.env
